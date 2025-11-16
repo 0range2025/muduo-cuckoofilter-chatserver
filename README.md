@@ -59,9 +59,7 @@ protobuf（可选，用于消息序列化）
 pthread、libevent（Muduo 内置）
 
 安装与编译 / Installation
-# 克隆仓库
-git clone https://github.com/yourusername/Muduo-ClusterChat.git
-cd Muduo-ClusterChat
+
 
 # 创建编译目录
 mkdir build && cd build
